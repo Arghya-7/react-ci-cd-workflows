@@ -77,4 +77,4 @@ jobs:
         run: npm install --global vercel
 
       - name: deployment on vercel
-        run: vercel deploy dist --prod --yes --token="${{ secrets.VERCEL_KEY }}"
+        run: vercel deploy --prod --yes --token="${{ secrets.VERCEL_KEY }}"
